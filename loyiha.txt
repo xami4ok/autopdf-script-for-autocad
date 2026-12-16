@@ -1,3 +1,4 @@
 # Loyiha Pro: one PC per line: code1 code2 last-paid-day(YYYY-MM-DD) name
 56678 49661 2027-11-25 tg:9204032483
 60428 64117 2026-12-21 Arch_Yunusjon trial tg:1369903702
+53999 47670 2026-12-21 Odil aka 
